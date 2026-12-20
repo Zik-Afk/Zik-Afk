@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Banner.jpg" width="80%">
+  <img src="./BannerTwo.jpg" width="80%">
 </p>
 
 <h1 align="center">Ioannis Alexandros Mavrikos Garate</h1>
