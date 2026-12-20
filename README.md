@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">
-  ¡Hola 👋🏻! Soy Ioannis M.
+  ¡Hola! Soy Ioannis M. 👋🏻
 </h3>
 
 <table width="100%">
