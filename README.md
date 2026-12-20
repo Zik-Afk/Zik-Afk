@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Download free png of PNG hands of god and Adam, famous painting, remixed from artworks by Michelangelo Buonarroti about hand, png, michelangelo, renaissance, and michelangelo hands 3850900" width="100%">
+  <img src="./banner.png" width="80%">
 </p>
 
 <h1 align="center">Ioannis Alexandros Mavrikos Garate</h1>
