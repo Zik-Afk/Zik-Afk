@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./BannerTwo.jpg" width="80%">
+  <img src="./download.jpg" width="100%">
 </p>
 
 <h3 align="center">
