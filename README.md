@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">
-  Estudiante en Ingeniería en Ciencias Computacionales
+  ¡Hola 👋🏻! Soy Ioannis M.
 </h3>
 
 <table width="100%">
