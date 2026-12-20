@@ -2,8 +2,6 @@
   <img src="./BannerTwo.jpg" width="80%">
 </p>
 
-<h1 align="center">Ioannis Alexandros Mavrikos Garate</h1>
-
 <h3 align="center">
   Estudiante en Ingeniería en Ciencias Computacionales
 </h3>
