@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./GitHub.jpg" width="100%">
+  <img src="./GitHub.jpg" width="50%">
 </p>
 
 <h3 align="center">
