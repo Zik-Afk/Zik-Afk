@@ -6,11 +6,20 @@
   Estudiante en Ingeniería en Ciencias Computacionales
 </h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=Learn.+Code.+Build.;Computer+Science+Engineering;Software+Development" />
-</p>
-
-<h2 align="center">Sobre Mi:</h2>
-
-Estudiante de Ingeniería en Ciencias Computacionales.
-CETYS Universidad, Campus Tijuana.
+<table width="100%">
+  <tr>
+    <td colspan="2">
+      <h3>01 / Sobre Mí</h3>
+    </td>
+  </tr>
+  <tr>
+    <td width="70%">
+      <b>Estudiante de Ingeniería en Ciencias Computacionales.</b>
+      <p>CETYS Universidad, Campus Tijuana.</p>
+      <p>Interesado en la tecnología, la programación y las ciencias computacionales.</p>
+    </td>
+    <td width="30%" align="center">
+      <img src="./about.jpg" width="180">
+    </td>
+  </tr>
+</table>
