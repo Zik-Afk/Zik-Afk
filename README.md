@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./GitHubThree.jpg" width="100%">
+  <img src="./Universe.jpg" width="80%">
 </p>
 
 <table>
