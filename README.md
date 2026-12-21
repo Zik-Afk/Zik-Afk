@@ -22,7 +22,7 @@
       </p>
     </td>
     <td width="240" align="center">
-      <img src="./about.jpg" width="200">
+      <img src="./GitHubFour.jpg" width="200">
     </td>
   </tr>
 </table>
